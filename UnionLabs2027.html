@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>NSF CIRC UnionLabs Community Workshop 2027</title>
+   
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <link rel="stylesheet" href="./UnionLabs2026_Files/w3.css">
+   <link href="./UnionLabs2026_Files/wcnee.css" rel="stylesheet" type="text/css" id="styleId">
+   <link rel="stylesheet" href="./UnionLabs2026_Files/css">
+   <link rel="stylesheet" href="./UnionLabs2026_Files/css(1)">
+   <link rel="stylesheet" href="./UnionLabs2026_Files/font-awesome.min.css">
+   <style>
+      body,h1,h2,h3,h4,h5,h6 {font-family: "Lato", sans-serif}
+      .w3-bar,h1,button {font-family: "Montserrat", sans-serif}
+      .fa-anchor,.fa-coffee {font-size:200px}
+      #home {padding-top:8px;}
+      #home > .w3-content {max-width:1200px;}
+      .logo-row {
+         display:flex;
+         align-items:center;
+         justify-content:center;
+         flex-wrap:wrap;
+         gap:18px 42px;
+         margin:0 auto 10px;
+      }
+      .logo-row img {
+         display:block;
+         max-width:100%;
+         height:auto;
+      }
+      .logo-unionlabs {width:250px;}
+      .logo-nsf {width:150px;}
+      .logo-cloudbank, .logo-access {width:250px;}
+      .workshop-tagline {
+         font-size:32px;
+         line-height:1.35;
+         font-weight:400;
+         text-align:left;
+         margin:14px 0 8px;
+      }
+
+      .top-banner {
+         display:block;
+         width:100%;
+         max-width:1200px;
+         height:auto;
+         margin:0 auto 10px;
+      }
+
+      .main-sections {
+         width:calc(100% - 32px);
+         max-width:1200px;
+         margin:0 auto;
+         padding:0;
+      }
+
+      .content-section {
+         width:100%;
+         max-width:1200px;
+         margin:0 auto 22px;
+         padding:32px 28px;
+         box-sizing:border-box;
+      }
+
+      .content-section.section-grey {
+         background-color:#f1f1f1 !important;
+      }
+
+      .content-section.section-white {
+         background-color:#ffffff !important;
+      }
+
+      .content-section > .w3-content {
+         width:100%;
+         max-width:1144px;
+         margin-left:auto;
+         margin-right:auto;
+      }
+
+      .university-logo-placeholder {
+         width:220px;
+         height:90px;
+         margin:0 auto;
+         border:2px dashed #999;
+         border-radius:6px;
+         display:flex;
+         align-items:center;
+         justify-content:center;
+         box-sizing:border-box;
+         padding:10px;
+         color:#666;
+         background:#fafafa;
+         font-size:16px;
+         text-align:center;
+      }
+
+      .content-section {scroll-margin-top:72px;}
+      .past-event {padding:0; background:transparent;}
+      #committees img {max-width:100%;}
+      #patron img {max-width:100%; height:auto;}
+      @media (max-width:700px) {
+         #committees table, #committees tbody, #committees tr, #committees td {display:block; width:100% !important;}
+         #committees tr {margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid #ddd;}
+         #committees td {text-align:center;}
+         #committees tr td:last-child img {max-width:200px;}
+         #patron img {max-width:100%; height:auto;}
+         .logo-row {gap:14px 24px;}
+         .logo-unionlabs {width:210px;}
+         .logo-nsf {width:110px;}
+         .logo-cloudbank, .logo-access {width:190px;}
+         .workshop-tagline {font-size:23px; margin-top:10px;}
+
+         .main-sections {
+            width:calc(100% - 16px);
+         }
+         .content-section {
+            padding:24px 16px;
+            margin-bottom:14px;
+         }
+
+      }
+   </style>
+</head>
+<body>
+
+      <div class="w3-top">
+         <div class="w3-bar w3-deep-orange w3-card-2 w3-left-align w3-large">
+            <a class="w3-bar-item w3-button w3-hide-medium w3-hide-large w3-right w3-padding-large w3-hover-white w3-large w3-deep-orange" href="javascript:void(0);" onclick="myFunction()" title="Toggle Navigation Menu" aria-label="Toggle Navigation Menu" aria-expanded="false"><i class="fa fa-bars" aria-hidden="true"></i></a>
+            <a href="#" class="w3-bar-item w3-button w3-padding-large w3-white">Home</a>
+            <a href="#scope" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Scope</a>
+            <a href="#patron" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Collaborators</a>
+            <a href="#committees" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Co-Chairs</a>
+			<a href="#speaker" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Speakers</a>
+            <a href="#program" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Program</a>
+           
+            <a href="#past-events" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Past Events</a>
+            <a href="#contact" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Contact</a>
+</div>
+         <nav id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium">
+            <a href="#scope" class="w3-bar-item w3-button" onclick="myFunction()">Scope</a>
+            <a href="#patron" class="w3-bar-item w3-button" onclick="myFunction()">Collaborators</a>
+            <a href="#committees" class="w3-bar-item w3-button" onclick="myFunction()">Co-Chairs</a>
+            <a href="#speaker" class="w3-bar-item w3-button" onclick="myFunction()">Speakers</a>
+            <a href="#program" class="w3-bar-item w3-button" onclick="myFunction()">Program</a>
+            <a href="#past-events" class="w3-bar-item w3-button" onclick="myFunction()">Past Events</a>
+            <a href="#contact" class="w3-bar-item w3-button" onclick="myFunction()">Contact</a>
+         </nav>
+      </div>
+      
+      <header class="w3-container w3-white" style="padding-top:64px;">
+      </header>
+      
+      <div class="w3-row-padding w3-padding-8 w3-container" id="home">
+         <div class="w3-content">
+            <div class="logo-row">
+               <a href="https://www.nsf.gov/"><img class="logo-nsf" src="./UnionLabs2026_Files/NSF.png" alt="National Science Foundation"></a>
+               <a href="https://access-ci.org/"><img class="logo-access" src="./UnionLabs2026_Files/access.jpg" alt="ACCESS"></a>
+               <a href="https://www.cloudbank.org/"><img class="logo-cloudbank" src="./UnionLabs2026_Files/cloudbank.png" alt="CloudBank"></a>
+               <a href="http://unionlabs.s3-website-us-east-1.amazonaws.com/login"><img class="logo-unionlabs" src="./UnionLabs2026_Files/unionlabs2.png" alt="UnionLabs"></a>
+            </div>
+
+            <iframe
+              src="interactive_world_map.html"
+              width="100%"
+              height="400"
+              style="border:none;">
+            </iframe>
+            
+            <h2 class="w3-text-deep-orange" style="font-size:clamp(24px, 3.65vw, 44px); margin-bottom:-25px;"><b>NSF CIRC UnionLabs Community Workshop 2027</b></h2>
+            <h3 class="w3-text-deep-orange workshop-tagline"><i>Building a Global Federated Ecosystem for Experimental Wireless Research</i></h3>			
+			<br>
+			<h3>Virginia Tech, Blacksburg, VA &middot; Date to be determined</h3>
+            <div style="background:#fff3e0; border-left:5px solid #ff5722; padding:16px 20px; margin:12px 0 24px;">
+               <p style="font-size:20px; margin:0;"><b>Workshop announcement:</b> The workshop will take place at Virginia Tech in 2027. The date, detailed venue, program, and registration information will be announced.</p>
+            </div>
+         </div>
+      </div>
+
+      <div class="w3-container main-sections">
+         <div class="w3-container content-section section-grey" id="scope">
+            <div class="w3-content">
+
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Scope</b></h1>
+               <div class="w3-row-padding">
+                  <div>
+                     <p style="font-size:20px" align="justify">
+                        The UnionLabs Community Workshop brings together researchers, educators, testbed operators,
+                        industry practitioners, and government stakeholders to advance an open and federated ecosystem
+                        for experimental wireless research. The workshop provides a forum for sharing research challenges,
+                        technical solutions, operational experience, and community needs related to the federation of
+                        heterogeneous wireless testbeds, remote experimentation, reproducible research, and shared
+                        cyberinfrastructure.
+                     </p>
+                     <p style="font-size:20px" align="justify">
+                        Topics of interest include testbed federation and interoperability, experiment orchestration,
+                        cloud-edge integration, software-defined wireless platforms, open-source tools, security and trust,
+                        resource discovery and scheduling, dataset sharing, reproducibility, education and workforce
+                        development, and emerging applications involving 5G/6G, Internet of Things, UAV networks, rural
+                        connectivity, and AI-native wireless systems. The workshop will also facilitate discussions on
+                        sustainable governance models, community engagement, and future research directions for building
+                        a broadly accessible global wireless experimentation ecosystem.
+                     </p>
+                     <p style="font-size:20px" align="justify">
+                        UnionLabs is supported by the <b>U.S. NSF</b> through the <b>Community Infrastructure
+                        for Research in Computer and Information Science and Engineering (CIRC)</b> program under Awards
+                        <b>CNS-2549413</b> and <b>CNS-2450419</b>.
+                     </p>
+                  </div>
+               </div>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-white" id="patron">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange "><b>UnionLabs Collaborators and Users</b></h1>
+               <p style="font-size:18px;">Institutions in the UnionLabs research and testbed community. This list does not represent confirmed 2027 workshop attendees.</p>
+
+        <table style="padding:10px; width:100%; table-layout:fixed;" border="0px" cellpadding="10">
+          <colgroup>
+            <col style="width:23%;">
+            <col style="width:22%;">
+            <col style="width:32%;">
+            <col style="width:23%;">
+          </colgroup>
+          <tbody>
+            <tr>
+              <td valign="center"><center> <a href="https://www.vt.edu/"> <img src="./UnionLabs2026_Files/vt.png" width="250"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://www.buffalo.edu/"> <img src="./UnionLabs2026_Files/ub.png" width="130"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://www.fau.edu/engineering/research/c2a2/"> <img src="./UnionLabs2026_Files/fau.jfif" width="400"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://welcome.miami.edu/"> <img src="./UnionLabs2026_Files/Miami.png" width="150"> </a> </center> </td>
+            </tr>
+            <tr>
+              <td valign="top"><center> <a href="https://www.tcd.ie/"> <img src="./UnionLabs2026_Files/TrinityCD.png" width="130"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://www.uga.edu/"> <img src="./UnionLabs2026_Files/uga.png" width="180"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://insi.northeastern.edu/"> <img src="./UnionLabs2026_Files/insi.png" width="250"> </a> </center> </td>
+              <td valign="top"><center> <a href=""> <img src="./UnionLabs2026_Files/ajou.png" width="250"> </a> </center> </td>
+            </tr>
+            <tr>
+              <td valign="top"><center> <a href="https://networks.imdea.org/"> <img src="./UnionLabs2026_Files/imdea.png" width="180"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://aiedge.osu.edu/"> <img src="./UnionLabs2026_Files/AIEdge.png" width="200"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://www.georgiasouthern.edu/"> <img src="./UnionLabs2026_Files/GSU.png" width="200"> </a> </center> </td>
+              <td valign="center"><center> <a href="https://www.ufl.edu/"> <img src="./UnionLabs2026_Files/uf.png" width="250"> </a> </center> </td>
+            </tr>
+            <tr>
+              <td valign="top"><center> <a href="https://twin-cities.umn.edu/"> <img src="./UnionLabs2026_Files/umn.png" width="200"> </a> </center> </td>
+            </tr>
+          </tbody>
+        </table>  
+            
+        
+            </div>
+         </div>         
+
+         <div class="w3-container content-section section-grey" id="committees">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Workshop Co-Chairs</b></h1>
+            </div>
+
+            <div class="w3-content">
+               <table style="padding:0px; width:100%;" border="0px" cellpadding="10">
+                  <tbody>
+                     <tr>
+                        <td valign="top" style="width:18%;">
+                           <center><img src="./UnionLabs2026_Files/guan.jpg" width="150" height="180" alt="Zhangyu Guan"><br></center>
+                        </td>
+                        <td valign="top" style="width:52%;">
+                           <font size="2">
+                              <b>Zhangyu Guan</b>
+                              <a href="https://wingslabwireless.github.io/" target="_blank">[Website]</a><br>
+                              The Bradley Department of Electrical and Computer Engineering<br>
+                              Virginia Tech, USA<br>
+                           </font>
+                        </td>
+                        <td valign="middle" style="width:30%;">
+                           <center><a href="https://www.vt.edu/" target="_blank"><img src="./UnionLabs2026_Files/vt.png" width="300" style="max-height:200px; object-fit:contain;" alt="Virginia Tech"></a></center>
+                        </td>
+                     </tr>
+
+                     <tr>
+                        <td valign="top">
+                           <center><img src="./UnionLabs2026_Files/mingyue.jfif" width="150" height="205" alt="Mingyue Ji"><br></center>
+                        </td>
+                        <td valign="top">
+                           <font size="2">
+                              <b>Mingyue Ji</b>
+                              <a href="https://faculty.eng.ufl.edu/mingyueji/" target="_blank">[Website]</a><br>
+                              Department of Electrical and Computer Engineering<br>
+                              University of Florida, USA<br>
+                           </font>
+                        </td>
+                        <td valign="middle">
+                           <center><a href="https://www.ufl.edu/" target="_blank"><img src="./UnionLabs2026_Files/uf.png" width="300" style="max-height:200px; object-fit:contain;" alt="University of Florida"></a></center>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td valign="top">
+                           <center><img src="./UnionLabs2026_Files/nick.jpg" width="150" height="180" style="object-fit:cover;" alt="Nicholas Mastronarde"><br></center>
+                        </td>
+                        <td valign="top">
+                           <font size="2">
+                              <b>Nicholas Mastronarde</b>
+                              <a href="https://www.eng.buffalo.edu/~nmastron/people.html" target="_blank" rel="noopener noreferrer">[Website]</a><br>
+                              Department of Electrical and Computer Engineering<br>
+                              University at Buffalo, USA<br>
+                           </font>
+                        </td>
+                        <td valign="middle">
+                           <center><a href="https://www.buffalo.edu/" target="_blank" rel="noopener noreferrer"><img src="./UnionLabs2026_Files/ub.png" width="200" style="max-height:200px; object-fit:contain;" alt="University at Buffalo"></a></center>
+                        </td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-white" id="speaker">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Featured Speakers and Attendees</b></h1>
+               <p style="font-size:20px;">To be announced.</p>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-grey" id="program">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Workshop Program</b></h1>
+               <p style="font-size:20px;">The workshop program will be announced.</p>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-grey" id="past-events">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Past Events</b></h1>
+               <article class="past-event">
+                  <h3 style="margin:0 0 8px;"><b>NSF CIRC UnionLabs Community Workshop 2026</b></h3>
+                  <p style="font-size:18px; margin:0 0 12px;">December 18, 2026 &middot; University of Florida, Gainesville, FL</p>         
+                  <a class="w3-button w3-deep-orange w3-round" href="https://wingslabwireless.github.io/UnionLabs2026.html">2026 Workshop Website</a>
+               </article>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-grey" id="contact">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>Contact Us</b></h1>
+               <p style="font-size:20px;">E-mail the organizers:</p>
+               <ul style="font-size:20px; margin-top:0;">
+                  <li><b>Zhangyu Guan</b> (<a href="mailto:zhangyuguan@vt.edu">zhangyuguan@vt.edu</a>)</li>
+                  <li><b>Mingyue Ji</b> (<a href="mailto:mingyueji@ufl.edu">mingyueji@ufl.edu</a>)</li>
+                  <li><b>Nicholas Mastronarde</b> (<a href="mailto:nmastron@buffalo.edu">nmastron@buffalo.edu</a>)</li>
+               </ul>
+            </div>
+         </div>
+<div class="w3-container" style="position:relative">
+            <a href="#home" class="w3-button w3-normal w3-circle w3-blue" style="position:absolute;top:-18px;right:24px"> top </a> 
+         </div>
+
+      </div>
+
+      <script>
+         // Used to toggle the menu on small screens when clicking on the menu button
+         function myFunction() {
+             var menu = document.getElementById("navDemo");
+             var shown = menu.classList.toggle("w3-show");
+             var toggle = document.querySelector('[aria-label="Toggle Navigation Menu"]');
+             if (toggle) toggle.setAttribute("aria-expanded", String(shown));
+         }
+      </script>
+   
+</body></html>
