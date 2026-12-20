@@ -94,13 +94,18 @@
 
       .content-section {scroll-margin-top:72px;}
       .past-event {padding:0; background:transparent;}
-      #committees img {max-width:100%;}
+      #committees img, #steering img {max-width:100%;}
       #patron img {max-width:100%; height:auto;}
+      @media (max-width:1250px) {
+         .w3-top > .w3-bar > .w3-hide-small {display:none !important;}
+         .w3-top > .w3-bar > [aria-label="Toggle Navigation Menu"] {display:block !important;}
+         #navDemo.w3-show {display:block !important;}
+      }
       @media (max-width:700px) {
-         #committees table, #committees tbody, #committees tr, #committees td {display:block; width:100% !important;}
-         #committees tr {margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid #ddd;}
-         #committees td {text-align:center;}
-         #committees tr td:last-child img {max-width:200px;}
+         #committees table, #steering table, #committees tbody, #steering tbody, #committees tr, #steering tr, #committees td, #steering td {display:block; width:100% !important;}
+         #committees tr, #steering tr {margin-bottom:20px; padding-bottom:12px; border-bottom:1px solid #ddd;}
+         #committees td, #steering td {text-align:center;}
+         #committees tr td:last-child img, #steering tr td:last-child img {max-width:200px;}
          #patron img {max-width:100%; height:auto;}
          .logo-row {gap:14px 24px;}
          .logo-unionlabs {width:210px;}
@@ -127,7 +132,8 @@
             <a href="#" class="w3-bar-item w3-button w3-padding-large w3-white">Home</a>
             <a href="#scope" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Scope</a>
             <a href="#patron" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Collaborators</a>
-            <a href="#committees" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Co-Chairs</a>
+            <a href="#steering" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Steering Committee</a>
+            <a href="#committees" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Organizing Committee</a>
 			<a href="#speaker" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Speakers</a>
             <a href="#program" class="w3-bar-item w3-button w3-hide-small w3-padding-large w3-hover-white">Program</a>
 
@@ -137,7 +143,8 @@
          <nav id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium">
             <a href="#scope" class="w3-bar-item w3-button" onclick="myFunction()">Scope</a>
             <a href="#patron" class="w3-bar-item w3-button" onclick="myFunction()">Collaborators</a>
-            <a href="#committees" class="w3-bar-item w3-button" onclick="myFunction()">Co-Chairs</a>
+            <a href="#steering" class="w3-bar-item w3-button" onclick="myFunction()">Steering Committee</a>
+            <a href="#committees" class="w3-bar-item w3-button" onclick="myFunction()">Organizing Committee</a>
             <a href="#speaker" class="w3-bar-item w3-button" onclick="myFunction()">Speakers</a>
             <a href="#program" class="w3-bar-item w3-button" onclick="myFunction()">Program</a>
             <a href="#past-events" class="w3-bar-item w3-button" onclick="myFunction()">Past Events</a>
@@ -223,21 +230,21 @@
           <tbody>
             <tr>
               <td valign="center"><center> <a href="https://www.vt.edu/"> <img src="./UnionLabs2026_Files/vt.png" width="250"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://insi.northeastern.edu/"> <img src="./UnionLabs2026_Files/insi.png" width="250"> </a> </center> </td>
+              <td valign="center"><center> <a href="https://www.ufl.edu/"> <img src="./UnionLabs2026_Files/uf.png" width="250"> </a> </center> </td>
               <td valign="top"><center> <a href="https://www.buffalo.edu/"> <img src="./UnionLabs2026_Files/ub.png" width="130"> </a> </center> </td>
-              <td valign="top"><center> <a href="https://www.fau.edu/engineering/research/c2a2/"> <img src="./UnionLabs2026_Files/fau.jfif" width="400"> </a> </center> </td>
-              <td valign="top"><center> <a href="https://welcome.miami.edu/"> <img src="./UnionLabs2026_Files/Miami.png" width="150"> </a> </center> </td>
             </tr>
             <tr>
               <td valign="top"><center> <a href="https://www.tcd.ie/"> <img src="./UnionLabs2026_Files/TrinityCD.png" width="130"> </a> </center> </td>
               <td valign="top"><center> <a href="https://www.uga.edu/"> <img src="./UnionLabs2026_Files/uga.png" width="180"> </a> </center> </td>
-              <td valign="top"><center> <a href="https://insi.northeastern.edu/"> <img src="./UnionLabs2026_Files/insi.png" width="250"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://www.fau.edu/engineering/research/c2a2/"> <img src="./UnionLabs2026_Files/fau.jfif" width="400"> </a> </center> </td>
               <td valign="top"><center> <a href=""> <img src="./UnionLabs2026_Files/ajou.png" width="250"> </a> </center> </td>
             </tr>
             <tr>
               <td valign="top"><center> <a href="https://networks.imdea.org/"> <img src="./UnionLabs2026_Files/imdea.png" width="180"> </a> </center> </td>
               <td valign="top"><center> <a href="https://aiedge.osu.edu/"> <img src="./UnionLabs2026_Files/AIEdge.png" width="200"> </a> </center> </td>
               <td valign="top"><center> <a href="https://www.georgiasouthern.edu/"> <img src="./UnionLabs2026_Files/GSU.png" width="200"> </a> </center> </td>
-              <td valign="center"><center> <a href="https://www.ufl.edu/"> <img src="./UnionLabs2026_Files/uf.png" width="250"> </a> </center> </td>
+              <td valign="top"><center> <a href="https://welcome.miami.edu/"> <img src="./UnionLabs2026_Files/Miami.png" width="150"> </a> </center> </td>
             </tr>
             <tr>
               <td valign="top"><center> <a href="https://twin-cities.umn.edu/"> <img src="./UnionLabs2026_Files/umn.png" width="200"> </a> </center> </td>
@@ -249,7 +256,50 @@
             </div>
          </div>
 
-         <div class="w3-container content-section section-grey" id="committees">
+         <div class="w3-container content-section section-grey" id="steering">
+            <div class="w3-content">
+               <h1 class="w3-xxlarge w3-text-deep-orange"><b>UnionLabs Steering Committee</b></h1>
+               <table style="padding:0px; width:100%;" border="0px" cellpadding="10">
+                  <tbody>
+                     <tr>
+                        <td valign="top" style="width:18%;">
+                           <center><img src="./UnionLabs_Files/TommasoMelodia.jpg" width="150" height="180" style="object-fit:cover;" alt="Tommaso Melodia"><br></center>
+                        </td>
+                        <td valign="top" style="width:52%;">
+                           <font size="2">
+                              <b>Tommaso Melodia</b>
+                              <a href="https://wineslab.github.io/team/tommaso-melodia" target="_blank" rel="noopener noreferrer">[Website]</a><br>
+                              Department of Electrical and Computer Engineering<br>
+                              Institute for Intelligent Networked Systems (INSI) <br>
+                              Northeastern University, USA<br>
+                           </font>
+                        </td>
+                        <td valign="middle" style="width:30%;">
+                           <center><a href="https://insi.northeastern.edu/" target="_blank" rel="noopener noreferrer"><img src="./UnionLabs2026_Files/insi.png" width="300" style="max-height:200px; object-fit:contain;" alt="Northeastern University"></a></center>
+                        </td>
+                     </tr>
+                     <tr>
+                        <td valign="top" style="width:18%;">
+                           <center><img src="./UnionLabs2026_Files/guan.jpg" width="150" height="180" alt="Zhangyu Guan"><br></center>
+                        </td>
+                        <td valign="top" style="width:52%;">
+                           <font size="2">
+                              <b>Zhangyu Guan</b>
+                              <a href="https://wingslabwireless.github.io/" target="_blank">[Website]</a><br>
+                              The Bradley Department of Electrical and Computer Engineering<br>
+                              Virginia Tech, USA<br>
+                           </font>
+                        </td>
+                        <td valign="middle" style="width:30%;">
+                           <center><a href="https://www.vt.edu/" target="_blank"><img src="./UnionLabs2026_Files/vt.png" width="300" style="max-height:200px; object-fit:contain;" alt="Virginia Tech"></a></center>
+                        </td>
+                     </tr>
+                  </tbody>
+               </table>
+            </div>
+         </div>
+
+         <div class="w3-container content-section section-white" id="committees">
             <div class="w3-content">
                <h1 class="w3-xxlarge w3-text-deep-orange"><b>Workshop Co-Chairs</b></h1>
             </div>
@@ -311,21 +361,21 @@
             </div>
          </div>
 
-         <div class="w3-container content-section section-white" id="speaker">
+         <div class="w3-container content-section section-grey" id="speaker">
             <div class="w3-content">
                <h1 class="w3-xxlarge w3-text-deep-orange"><b>Featured Speakers and Attendees</b></h1>
                <p style="font-size:20px;">To be announced.</p>
             </div>
          </div>
 
-         <div class="w3-container content-section section-grey" id="program">
+         <div class="w3-container content-section section-white" id="program">
             <div class="w3-content">
                <h1 class="w3-xxlarge w3-text-deep-orange"><b>Workshop Program</b></h1>
                <p style="font-size:20px;">The workshop program will be announced.</p>
             </div>
          </div>
 
-         <div class="w3-container content-section section-white" id="past-events">
+         <div class="w3-container content-section section-grey" id="past-events">
             <div class="w3-content">
                <h1 class="w3-xxlarge w3-text-deep-orange"><b>Past Events</b></h1>
                <article class="past-event">
@@ -336,7 +386,7 @@
             </div>
          </div>
 
-         <div class="w3-container content-section section-grey" id="contact">
+         <div class="w3-container content-section section-white" id="contact">
             <div class="w3-content">
                <h1 class="w3-xxlarge w3-text-deep-orange"><b>Contact Us</b></h1>
                <p style="font-size:20px;">E-mail the organizers:</p>
